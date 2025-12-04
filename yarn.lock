@@ -1408,8 +1408,7 @@
     uuid "^3.3.2"
 
 "@elastic/datemath@link:packages/elastic-datemath":
-  version "0.0.0"
-  uid ""
+  version "5.0.3"
 
 "@elastic/elasticsearch@npm:@elastic/elasticsearch-canary@^8.0.0-canary":
   version "8.0.0-canary.1"
@@ -1431,8 +1430,7 @@
     semver "7.3.2"
 
 "@elastic/eslint-config-kibana@link:packages/elastic-eslint-config-kibana":
-  version "0.0.0"
-  uid ""
+  version "0.15.0"
 
 "@elastic/eslint-plugin-eui@0.0.2":
   version "0.0.2"
@@ -1571,7 +1569,6 @@
 
 "@elastic/safer-lodash-set@link:packages/elastic-safer-lodash-set":
   version "0.0.0"
-  uid ""
 
 "@elastic/search-ui-app-search-connector@^1.5.0":
   version "1.5.0"
@@ -2658,132 +2655,151 @@
     regenerator-runtime "^0.13.3"
 
 "@kbn/ace@link:packages/kbn-ace":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/analytics@link:packages/kbn-analytics":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/apm-config-loader@link:packages/kbn-apm-config-loader":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@elastic/safer-lodash-set" "link:packages/elastic-safer-lodash-set"
+    "@kbn/utils" "link:packages/kbn-utils"
 
 "@kbn/babel-code-parser@link:packages/kbn-babel-code-parser":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/babel-preset" "link:packages/kbn-babel-preset"
 
 "@kbn/babel-preset@link:packages/kbn-babel-preset":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/config-schema@link:packages/kbn-config-schema":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/config@link:packages/kbn-config":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@elastic/safer-lodash-set" "link:packages/elastic-safer-lodash-set"
+    "@kbn/config-schema" "link:packages/kbn-config-schema"
+    "@kbn/logging" "link:packages/kbn-logging"
+    "@kbn/std" "link:packages/kbn-std"
 
 "@kbn/dev-utils@link:packages/kbn-dev-utils":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/utils" "link:packages/kbn-utils"
 
 "@kbn/es-archiver@link:packages/kbn-es-archiver":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/dev-utils" "link:packages/kbn-dev-utils"
+    "@kbn/test" "link:packages/kbn-test"
+    "@kbn/utils" "link:packages/kbn-utils"
 
 "@kbn/es@link:packages/kbn-es":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/dev-utils" "link:packages/kbn-dev-utils"
 
 "@kbn/eslint-import-resolver-kibana@link:packages/kbn-eslint-import-resolver-kibana":
-  version "0.0.0"
-  uid ""
+  version "2.0.0"
 
 "@kbn/eslint-plugin-eslint@link:packages/kbn-eslint-plugin-eslint":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/expect@link:packages/kbn-expect":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/i18n@link:packages/kbn-i18n":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/interpreter@link:packages/kbn-interpreter":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/i18n" "link:packages/kbn-i18n"
 
 "@kbn/legacy-logging@link:packages/kbn-legacy-logging":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/utils" "link:packages/kbn-utils"
 
 "@kbn/logging@link:packages/kbn-logging":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/std" "link:packages/kbn-std"
 
 "@kbn/monaco@link:packages/kbn-monaco":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/i18n" "link:packages/kbn-i18n"
 
 "@kbn/optimizer@link:packages/kbn-optimizer":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/babel-preset" "link:packages/kbn-babel-preset"
+    "@kbn/config" "link:packages/kbn-config"
+    "@kbn/dev-utils" "link:packages/kbn-dev-utils"
+    "@kbn/std" "link:packages/kbn-std"
+    "@kbn/ui-shared-deps" "link:packages/kbn-ui-shared-deps"
 
 "@kbn/plugin-generator@link:packages/kbn-plugin-generator":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/dev-utils" "link:packages/kbn-dev-utils"
 
 "@kbn/plugin-helpers@link:packages/kbn-plugin-helpers":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/dev-utils" "link:packages/kbn-dev-utils"
+    "@kbn/optimizer" "link:packages/kbn-optimizer"
 
 "@kbn/pm@link:packages/kbn-pm":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/utils" "link:packages/kbn-utils"
 
 "@kbn/release-notes@link:packages/kbn-release-notes":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/dev-utils" "link:packages/kbn-dev-utils"
+    "@kbn/utils" "link:packages/kbn-utils"
 
 "@kbn/std@link:packages/kbn-std":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/storybook@link:packages/kbn-storybook":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/telemetry-tools@link:packages/kbn-telemetry-tools":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/test-subj-selector@link:packages/kbn-test-subj-selector":
-  version "0.0.0"
-  uid ""
+  version "0.2.1"
 
 "@kbn/test@link:packages/kbn-test":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/es" "link:packages/kbn-es"
+    "@kbn/i18n" "link:packages/kbn-i18n"
+    "@kbn/optimizer" "link:packages/kbn-optimizer"
 
 "@kbn/ui-framework@link:packages/kbn-ui-framework":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/ui-shared-deps@link:packages/kbn-ui-shared-deps":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/i18n" "link:packages/kbn-i18n"
+    "@kbn/monaco" "link:packages/kbn-monaco"
 
 "@kbn/utility-types@link:packages/kbn-utility-types":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/utils@link:packages/kbn-utils":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/config-schema" "link:packages/kbn-config-schema"
 
 "@loaders.gl/core@2.3.1", "@loaders.gl/core@^2.3.1":
   version "2.3.1"
@@ -8709,10 +8725,10 @@ buffer-crc32@^0.2.1, buffer-crc32@^0.2.13, buffer-crc32@~0.2.3:
   resolved "https://registry.yarnpkg.com/buffer-crc32/-/buffer-crc32-0.2.13.tgz#0d333e3f00eac50aa1454abd30ef8c2a5d9a7242"
   integrity sha1-DTM+PwDqxQqhRUq9MO+MKl2ackI=
 
-buffer-equal-constant-time@1.0.1:
+buffer-equal-constant-time@^1.0.1:
   version "1.0.1"
   resolved "https://registry.yarnpkg.com/buffer-equal-constant-time/-/buffer-equal-constant-time-1.0.1.tgz#f8e71132f7ffe6e01a5c9697a4c6f3e48d5cc819"
-  integrity sha1-+OcRMvf/5uAaXJaXpMbz5I1cyBk=
+  integrity sha512-zRpUiDwd/xk6ADqPMATG8vc9VPrkck7T07OIx0gnjmJAnHnTVXNQG3vfvWNuiZIkwu9KrKdA1iJKfsfTVxE6NA==
 
 buffer-equal@0.0.1:
   version "0.0.1"
@@ -18275,21 +18291,21 @@ just-reduce-object@^1.0.3:
   resolved "https://registry.yarnpkg.com/just-reduce-object/-/just-reduce-object-1.1.0.tgz#d29d172264f8511c74462de30d72d5838b6967e6"
   integrity sha512-nGyg7N9FEZsyrGQNilkyVLxKPsf96iel5v0DrozQ19ML+96HntyS/53bOP68iK/kZUGvsL3FKygV8nQYYhgTFw==
 
-jwa@^1.4.1:
-  version "1.4.1"
-  resolved "https://registry.yarnpkg.com/jwa/-/jwa-1.4.1.tgz#743c32985cb9e98655530d53641b66c8645b039a"
-  integrity sha512-qiLX/xhEEFKUAJ6FiBMbes3w9ATzyk5W7Hvzpa/SLYdxNtng+gcurvrI7TbACjIXlsJyr05/S1oUhZrc63evQA==
+jwa@^1.4.2:
+  version "1.4.2"
+  resolved "https://registry.yarnpkg.com/jwa/-/jwa-1.4.2.tgz#16011ac6db48de7b102777e57897901520eec7b9"
+  integrity sha512-eeH5JO+21J78qMvTIDdBXidBd6nG2kZjg5Ohz/1fpa28Z4CcsWUzJ1ZZyFq/3z3N17aZy+ZuBoHljASbL1WfOw==
   dependencies:
-    buffer-equal-constant-time "1.0.1"
+    buffer-equal-constant-time "^1.0.1"
     ecdsa-sig-formatter "1.0.11"
     safe-buffer "^5.0.1"
 
 jws@^3.2.2:
-  version "3.2.2"
-  resolved "https://registry.yarnpkg.com/jws/-/jws-3.2.2.tgz#001099f3639468c9414000e99995fa52fb478304"
-  integrity sha512-YHlZCB6lMTllWDtSPHz/ZXTsi8S00usEV6v1tjq8tOUZzw7DpSDWVXjXDre6ed1w/pd495ODpHZYSdkRTsa0HA==
+  version "3.2.3"
+  resolved "https://registry.yarnpkg.com/jws/-/jws-3.2.3.tgz#5ac0690b460900a27265de24520526853c0b8ca1"
+  integrity sha512-byiJ0FLRdLdSVSReO/U4E7RoEyOCKnEnEPMjq3HxWtvzLsV08/i5RQKsFVNkCldrCaPr2vDNAOMsfs8T/Hze7g==
   dependencies:
-    jwa "^1.4.1"
+    jwa "^1.4.2"
     safe-buffer "^5.0.1"
 
 kdbush@^3.0.0:
