@@ -1408,8 +1408,7 @@
     uuid "^3.3.2"
 
 "@elastic/datemath@link:packages/elastic-datemath":
-  version "0.0.0"
-  uid ""
+  version "5.0.3"
 
 "@elastic/elasticsearch@npm:@elastic/elasticsearch-canary@^8.0.0-canary":
   version "8.0.0-canary.1"
@@ -1431,8 +1430,7 @@
     semver "7.3.2"
 
 "@elastic/eslint-config-kibana@link:packages/elastic-eslint-config-kibana":
-  version "0.0.0"
-  uid ""
+  version "0.15.0"
 
 "@elastic/eslint-plugin-eui@0.0.2":
   version "0.0.2"
@@ -1571,7 +1569,6 @@
 
 "@elastic/safer-lodash-set@link:packages/elastic-safer-lodash-set":
   version "0.0.0"
-  uid ""
 
 "@elastic/search-ui-app-search-connector@^1.5.0":
   version "1.5.0"
@@ -2658,132 +2655,151 @@
     regenerator-runtime "^0.13.3"
 
 "@kbn/ace@link:packages/kbn-ace":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/analytics@link:packages/kbn-analytics":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/apm-config-loader@link:packages/kbn-apm-config-loader":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@elastic/safer-lodash-set" "link:packages/elastic-safer-lodash-set"
+    "@kbn/utils" "link:packages/kbn-utils"
 
 "@kbn/babel-code-parser@link:packages/kbn-babel-code-parser":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/babel-preset" "link:packages/kbn-babel-preset"
 
 "@kbn/babel-preset@link:packages/kbn-babel-preset":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/config-schema@link:packages/kbn-config-schema":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/config@link:packages/kbn-config":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@elastic/safer-lodash-set" "link:packages/elastic-safer-lodash-set"
+    "@kbn/config-schema" "link:packages/kbn-config-schema"
+    "@kbn/logging" "link:packages/kbn-logging"
+    "@kbn/std" "link:packages/kbn-std"
 
 "@kbn/dev-utils@link:packages/kbn-dev-utils":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/utils" "link:packages/kbn-utils"
 
 "@kbn/es-archiver@link:packages/kbn-es-archiver":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/dev-utils" "link:packages/kbn-dev-utils"
+    "@kbn/test" "link:packages/kbn-test"
+    "@kbn/utils" "link:packages/kbn-utils"
 
 "@kbn/es@link:packages/kbn-es":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/dev-utils" "link:packages/kbn-dev-utils"
 
 "@kbn/eslint-import-resolver-kibana@link:packages/kbn-eslint-import-resolver-kibana":
-  version "0.0.0"
-  uid ""
+  version "2.0.0"
 
 "@kbn/eslint-plugin-eslint@link:packages/kbn-eslint-plugin-eslint":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/expect@link:packages/kbn-expect":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/i18n@link:packages/kbn-i18n":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/interpreter@link:packages/kbn-interpreter":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/i18n" "link:packages/kbn-i18n"
 
 "@kbn/legacy-logging@link:packages/kbn-legacy-logging":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/utils" "link:packages/kbn-utils"
 
 "@kbn/logging@link:packages/kbn-logging":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/std" "link:packages/kbn-std"
 
 "@kbn/monaco@link:packages/kbn-monaco":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/i18n" "link:packages/kbn-i18n"
 
 "@kbn/optimizer@link:packages/kbn-optimizer":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/babel-preset" "link:packages/kbn-babel-preset"
+    "@kbn/config" "link:packages/kbn-config"
+    "@kbn/dev-utils" "link:packages/kbn-dev-utils"
+    "@kbn/std" "link:packages/kbn-std"
+    "@kbn/ui-shared-deps" "link:packages/kbn-ui-shared-deps"
 
 "@kbn/plugin-generator@link:packages/kbn-plugin-generator":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/dev-utils" "link:packages/kbn-dev-utils"
 
 "@kbn/plugin-helpers@link:packages/kbn-plugin-helpers":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/dev-utils" "link:packages/kbn-dev-utils"
+    "@kbn/optimizer" "link:packages/kbn-optimizer"
 
 "@kbn/pm@link:packages/kbn-pm":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/utils" "link:packages/kbn-utils"
 
 "@kbn/release-notes@link:packages/kbn-release-notes":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/dev-utils" "link:packages/kbn-dev-utils"
+    "@kbn/utils" "link:packages/kbn-utils"
 
 "@kbn/std@link:packages/kbn-std":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/storybook@link:packages/kbn-storybook":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/telemetry-tools@link:packages/kbn-telemetry-tools":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/test-subj-selector@link:packages/kbn-test-subj-selector":
-  version "0.0.0"
-  uid ""
+  version "0.2.1"
 
 "@kbn/test@link:packages/kbn-test":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/es" "link:packages/kbn-es"
+    "@kbn/i18n" "link:packages/kbn-i18n"
+    "@kbn/optimizer" "link:packages/kbn-optimizer"
 
 "@kbn/ui-framework@link:packages/kbn-ui-framework":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/ui-shared-deps@link:packages/kbn-ui-shared-deps":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/i18n" "link:packages/kbn-i18n"
+    "@kbn/monaco" "link:packages/kbn-monaco"
 
 "@kbn/utility-types@link:packages/kbn-utility-types":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "@kbn/utils@link:packages/kbn-utils":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    "@kbn/config-schema" "link:packages/kbn-config-schema"
 
 "@loaders.gl/core@2.3.1", "@loaders.gl/core@^2.3.1":
   version "2.3.1"
@@ -4700,6 +4716,11 @@
   version "0.0.39"
   resolved "https://registry.yarnpkg.com/@types/estree/-/estree-0.0.39.tgz#e177e699ee1b8c22d23174caaa7422644389509f"
   integrity sha512-EYNwp3bU+98cpU4lAWYYL7Zz+2gryWH1qbdDTidVd6hkiR6weksdbMadyXKXNPEkQFhXM+hVO9ZygomHXp+AIw==
+
+"@types/estree@^1.0.0":
+  version "1.0.8"
+  resolved "https://registry.yarnpkg.com/@types/estree/-/estree-1.0.8.tgz#958b91c991b1867ced318bedea0e215ee050726e"
+  integrity sha512-dWHzHa2WqEXI/O1E9OjrocMTKJl2mSrEolh1Iomrv6U+JuNwaHXsXx9bLu5gG7BUWFIN0skIQJQ/L1rIex4X6w==
 
 "@types/expect@^1.20.4":
   version "1.20.4"
@@ -10791,6 +10812,13 @@ d3-array@1, "d3-array@1 - 2", d3-array@1.2.4, d3-array@^1.1.1, d3-array@^1.2.0, 
   resolved "https://registry.yarnpkg.com/d3-array/-/d3-array-1.2.4.tgz#635ce4d5eea759f6f605863dbcfc30edc737f71f"
   integrity sha512-KHW6M86R+FUPYGb3R5XiYjXPq7VzwxZ22buHhAEVG5ztoEcZZMLov530mmccaqA1GghZArjQV46fuc8kUqhhHw==
 
+d3-array@3.2.4:
+  version "3.2.4"
+  resolved "https://registry.yarnpkg.com/d3-array/-/d3-array-3.2.4.tgz#15fec33b237f97ac5d7c986dc77da273a8ed0bb5"
+  integrity sha512-tdQAmyA18i4J7wprpYq8ClcxZy3SC31QMeByyCFyRt7BVHdREQZ5lpzoe5mFEYZUWe+oq8HBvk9JjpibyEV4Jg==
+  dependencies:
+    internmap "1 - 2"
+
 d3-array@>=2.5, d3-array@^2.3.0, d3-array@^2.7.1:
   version "2.8.0"
   resolved "https://registry.yarnpkg.com/d3-array/-/d3-array-2.8.0.tgz#f76e10ad47f1f4f75f33db5fc322eb9ffde5ef23"
@@ -16292,6 +16320,11 @@ internal-slot@^1.0.2:
     es-abstract "^1.17.0-next.1"
     has "^1.0.3"
     side-channel "^1.0.2"
+
+"internmap@1 - 2":
+  version "2.0.3"
+  resolved "https://registry.yarnpkg.com/internmap/-/internmap-2.0.3.tgz#6685f23755e43c524e251d29cbc97248e3061009"
+  integrity sha512-5Hh7Y1wQbvY5ooGgPbDaL5iYLAPzMTUrjMulskHLH6wnv/A+1q5rgEaiuqEjB+oxGXIVZs1FF+R/KPN3ZSQYYg==
 
 interpret@^1.0.0, interpret@^1.1.0, interpret@^1.4.0:
   version "1.4.0"
@@ -28340,12 +28373,20 @@ vega-event-selector@^2.0.6, vega-event-selector@~2.0.6:
   resolved "https://registry.yarnpkg.com/vega-event-selector/-/vega-event-selector-2.0.6.tgz#6beb00e066b78371dde1a0f40cb5e0bbaecfd8bc"
   integrity sha512-UwCu50Sqd8kNZ1X/XgiAY+QAyQUmGFAwyDu7y0T5fs6/TPQnDo/Bo346NgSgINBEhEKOAMY1Nd/rPOk4UEm/ew==
 
-vega-expression@^4.0.0, vega-expression@^4.0.1, vega-expression@~4.0.1:
+vega-expression@^4.0.1, vega-expression@~4.0.1:
   version "4.0.1"
   resolved "https://registry.yarnpkg.com/vega-expression/-/vega-expression-4.0.1.tgz#c03e4fc68a00acac49557faa4e4ed6ac8a59c5fd"
   integrity sha512-ZrDj0hP8NmrCpdLFf7Rd/xMUHGoSYsAOTaYp7uXZ2dkEH5x0uPy5laECMc8TiQvL8W+8IrN2HAWCMRthTSRe2Q==
   dependencies:
     vega-util "^1.16.0"
+
+vega-expression@^5.2.1:
+  version "5.2.1"
+  resolved "https://registry.yarnpkg.com/vega-expression/-/vega-expression-5.2.1.tgz#04de5967b8f0dd0d599e5c64cc90d11d1e1d6c14"
+  integrity sha512-9KKbI2q9qTI55NSjD/dVWg3aeCtw+gwyWCiLMM47ha6iXrAN9pQ+EKRJfxOHuoDfCTlJJTaUfnnXgbqm0HEszg==
+  dependencies:
+    "@types/estree" "^1.0.0"
+    vega-util "^1.17.4"
 
 vega-expression@~3.0.0:
   version "3.0.0"
@@ -28519,12 +28560,13 @@ vega-schema-url-parser@^2.1.0:
   integrity sha512-JHT1PfOyVzOohj89uNunLPirs05Nf59isPT5gnwIkJph96rRgTIBJE7l7yLqndd7fLjr3P8JXHGAryRp74sCaQ==
 
 vega-selections@^5.1.5:
-  version "5.1.5"
-  resolved "https://registry.yarnpkg.com/vega-selections/-/vega-selections-5.1.5.tgz#c7662edf26c1cfb18623573b30590c9774348d1c"
-  integrity sha512-oRSsfkqYqA5xfEJqDpgnSDd+w0k6p6SGYisMD6rGXMxuPl0x0Uy6RvDr4nbEtB+dpWdoWEvgrsZVS6axyDNWvQ==
+  version "5.6.3"
+  resolved "https://registry.yarnpkg.com/vega-selections/-/vega-selections-5.6.3.tgz#408ed78b4f0f4864bb092df67774b326812b5f87"
+  integrity sha512-DXd+XVKcIjBAtSCcgtPx7cXuqG/7L98SWoFh6GKNu26EBUyn3zm0GAlZxNLPoI01Jz9Fb3YpSsewk2aIAbM68g==
   dependencies:
-    vega-expression "^4.0.0"
-    vega-util "^1.15.2"
+    d3-array "3.2.4"
+    vega-expression "^5.2.1"
+    vega-util "^1.17.4"
 
 vega-spec-injector@^0.0.2:
   version "0.0.2"
@@ -28576,6 +28618,11 @@ vega-util@^1.15.2, vega-util@^1.16.0, vega-util@~1.16.0:
   version "1.16.0"
   resolved "https://registry.yarnpkg.com/vega-util/-/vega-util-1.16.0.tgz#77405d8df0a94944d106bdc36015f0d43aa2caa3"
   integrity sha512-6mmz6mI+oU4zDMeKjgvE2Fjz0Oh6zo6WGATcvCfxH2gXBzhBHmy5d25uW5Zjnkc6QBXSWPLV9Xa6SiqMsrsKog==
+
+vega-util@^1.17.4:
+  version "1.17.4"
+  resolved "https://registry.yarnpkg.com/vega-util/-/vega-util-1.17.4.tgz#b35781fe8e8d030e6519746682843d7ef9ff6d27"
+  integrity sha512-+y3ZW7dEqM8Ck+KRsd+jkMfxfE7MrQxUyIpNjkfhIpGEreym+aTn7XUw1DKXqclr8mqTQvbilPo16B3lnBr0wA==
 
 vega-view-transforms@~4.5.8:
   version "4.5.8"
